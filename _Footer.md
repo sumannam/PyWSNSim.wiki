@@ -9,9 +9,9 @@ Email: sumannam@gmail.com
 GitHub Profile: [@sumannam](https://github.com/sumannam) (Link to maintainer's GitHub profile)
 
 5.2 Project Status
-Latest Stable Version: v1.0.1
+Latest Stable Version: v1.1.0
 
-Last Updated: Nov. 10, 2025
+Last Updated: Apr. 20, 2026
 
 5.3 License
 This project is licensed under the MIT License. See the LICENSE file in the root directory for more details.
